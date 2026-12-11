@@ -1,6 +1,16 @@
-﻿# Interactive Calculator & Unit Converter
+# Interactive Calculator & Unit Converter
 
 A beginner-friendly, menu-driven Python CLI program for basic arithmetic and unit conversions.
+
+## Project Requirements
+
+- Basic arithmetic (`+`, `-`, `*`, `/`)
+- Unit conversion (`km` to `miles`, `Celsius` to `Fahrenheit`, `kg` to `pounds`)
+- Input validation with `while` loops
+
+## Expected Outcome
+
+Master fundamental Python syntax, conditionals, functions, and user inputs.
 
 ## Features
 
